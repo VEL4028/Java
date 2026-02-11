@@ -1,0 +1,91 @@
+/* ===== BASIC RESET ===== */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== HEADER ===== */
+header {
+  background-color: #2c3e50;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* ===== NAV ===== */
+nav {
+  background-color: #34495e;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
+
+/* ===== TABLE ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid black;
+  padding: 10px;
+  text-align: center;
+}
+
+/* ===== FORM ===== */
+form {
+  border: 1px solid gray;
+  padding: 15px;
+  width: 300px;
+}
+
+/* ===== BOX MODEL ===== */
+section {
+  margin: 20px;
+  padding: 20px;
+  border: 1px solid #ccc;
+}
+
+/* ===== TRANSITION ===== */
+nav a:hover {
+  color: yellow;
+  transition: color 0.3s;
+}
+
+/* ===== ANIMATION ===== */
+header {
+  animation: slideDown 1s;
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-50px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 600px) {
+  body {
+    font-size: 14px;
+  }
+
+  form {
+    width: 100%;
+  }
+}
+
+/* ===== SECURITY PRACTICES ===== */
+/* No inline CSS */
+/* No user input in CSS */
+/* External trusted CSS only */
+
